@@ -11,6 +11,12 @@ design:
 ---
 
 ## 2026
+* **2026-12-01** 我们关于多模态大模型幻觉抑制的论文"AutoRisk-DPO: From Hallucination Detection toRisk-Calibrated Mitigation"已被CCF-A类会议The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027)录用。恭喜[周道杰](author/周道杰/)!
+   <br/><br/>
+* **2026-12-01** 我们关于遥感多模态基础模型的论文"RemoteZero: Geospatial Reasoning with Zero Labels"已被CCF-A类会议The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027)录用。恭喜[姚亮](author/姚亮/)!
+   <br/><br/>
+* **2026-12-01** 我们关于遥感多模态基础模型的论文"Enable Robust Multimodal Large Language Models for Earth Observation"已被CCF-A类会议The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027)录用。恭喜[闵锐（本科生）](author/闵锐/)!
+   <br/><br/>
 * **2026-11-23** 我们关于无人机大规模多模态预训练数据论文"Towards Controllable Virtual UAV Benchmark Generation"已被中科院一区TOP期刊IEEE Transactions on Geoscience and Remote Sensing (IEEE TGRS)录用！
    <br/><br/>
 * **2026-11-10** 刘凡教授获“中国创造学会创造成果奖”（青年创新奖）！

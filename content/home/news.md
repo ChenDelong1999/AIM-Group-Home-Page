@@ -11,6 +11,10 @@ design:
 ---
 
 ## 2026
+* **2026-12-21** 我们关于红外目标检测的论文"Language Guided Feature Disentanglement for Infrared Object Detection"已被中科院一区TOP期刊Pattern Recognition期刊录用。恭喜[马幸](author/马幸/)！
+   <br/><br/>
+* **2026-12-02** 我们关于遥感弱监督语义分割的论文"Attribute-Guided Fine-Grained Weakly Supervsed Semantic Segmentation for Remote Sensing Images"已被IEEE Geoscience and Remote Sensing Letters期刊录用。恭喜[王翌骏](author/王翌骏/)！
+   <br/><br/>
 * **2026-12-01** 我们关于多模态大模型幻觉抑制的论文"AutoRisk-DPO: From Hallucination Detection toRisk-Calibrated Mitigation"已被CCF-A类会议The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027)录用。恭喜[周道杰](author/周道杰/)!
    <br/><br/>
 * **2026-12-01** 我们关于遥感多模态基础模型的论文"RemoteZero: Geospatial Reasoning with Zero Labels"已被CCF-A类会议The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027)录用。恭喜[姚亮](author/姚亮/)!
